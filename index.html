@@ -8,7 +8,24 @@ home: true
 <p>In federated learning, I developed <a href="https://openreview.net/forum?id=HnwcrtoDd4">FSL-SAGE (ICML 2025)</a>, combining convergence analysis with implementations on geo-distributed GPU systems. My work on <a href="https://arxiv.org/abs/2605.19145">PMF-CL</a> studies memory-efficient continual learning through Pareto-optimal solutions for conflicting tasks. I also study the theoretical foundations of <strong>in-context learning in transformers</strong>.</p>
 <p>During my 2026 research internship at Emergence AI, I worked on <strong>verifiable code generation</strong>, developing Lean 4 evaluation metrics to assess whether generated formal specifications capture the intended behavior. This work led to <a href="https://openreview.net/forum?id=445UmzSXe6">Beyond Type-checking</a>, accepted at the NeurIPS 2026 Workshop on AI for Verifiable Coding, and an accompanying <a href="https://www.emergence.ai/blog/ss8awztldy2qh3lcs19jxndobobkb1">technical blog post</a>.</p>
 <p>Previously, I worked with <a href="https://ece.osu.edu/people/schniter.1">Prof. Philip Schniter</a> at OSU on <strong>image inverse problems</strong>, robust denoising, learned regularization, and approximate message passing. Before joining OSU, I worked at the Indian Institute of Science with <a href="https://cds.iisc.ac.in/faculty/simmhan/">Prof. Yogesh Simmhan</a>, Dr. Malati Hegde, and Mr. SVR Anand, developing and deploying low-cost wireless sensor networks for air-quality monitoring.</p><p class="personal-note">Outside research, I enjoy racquet sports, hiking, singing, playing guitar, and reading.</p></section>
-<aside id="news" class="news-panel" aria-labelledby="news-title"><div class="news-heading"><h2 id="news-title">News &amp; updates</h2><span class="small-label">Latest</span></div><div class="news-scroll" tabindex="0" role="region" aria-label="News updates, scroll for older entries"><ul>{% for item in site.data.news %}{% if item.date and item.text %}<li><time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %Y' }}</time><p>{{ item.text }}</p></li>{% endif %}{% endfor %}</ul></div><p class="news-hint">Scroll for earlier updates ↓</p></aside>
+<aside id="news" class="news-panel" aria-labelledby="news-title">
+  <div class="news-heading"><h2 id="news-title">News &amp; updates</h2><span class="small-label">Latest</span></div>
+  <div class="news-scroll" tabindex="0" role="region" aria-label="News updates, scroll for older entries">
+    <ul>
+      {% for item in site.data.news %}
+        {% if item.date and item.text %}
+          {% assign news_date = item.date | append: '' %}
+          {% assign display_date = news_date %}
+          {% if news_date.size == 7 %}
+            {% assign display_date = news_date | append: '-01' %}
+          {% endif %}
+          <li><time datetime="{{ news_date }}">{{ display_date | date: '%b %Y' }}</time><p>{{ item.text }}</p></li>
+        {% endif %}
+      {% endfor %}
+    </ul>
+  </div>
+  <p class="news-hint">Scroll for earlier updates ↓</p>
+</aside>
 <section id="research" class="section-block"><div class="section-heading"><div><p class="eyebrow">Research</p><h2>Research</h2></div><a href="{{ '/projects/' | relative_url }}">Explore projects ↗</a></div><div class="research-grid">
 <article><span class="research-number">01 /</span><h3>Federated learning</h3><p>Efficient federated and split learning, from convergence analysis to geo-distributed implementations for large language models.</p><a href="{{ '/projects/' | relative_url }}">Related projects ↗</a></article>
 <article><span class="research-number">02 /</span><h3>Continual learning</h3><p>Principled learning across sequential tasks, with memory-efficient algorithms that minimize forgetting.</p><a href="https://arxiv.org/abs/2605.19145">PMF-CL paper ↗</a></article>

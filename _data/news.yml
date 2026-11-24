@@ -1,3 +1,24 @@
+- date: "2026-11"
+  text: "Received the prestigious Presidential Fellowship from The Ohio State University Graduate School. I’m grateful for this recognition and support."
+
+- date: "2026-10"
+  text: 'My first-author paper, <a href="https://openreview.net/forum?id=445UmzSXe6">Beyond Type-checking</a>, was accepted to the NeurIPS 2026 Workshop on AI for Verifiable Coding.'
+
+- date: 2026-09-29
+  text: 'Our paper on training LLMs across geographically distributed compute was accepted to the <a href="https://collaborative-open-decentralized-fomo.github.io/">NeurIPS 2026 CODEC-FM workshop</a>.'
+
+- date: 2026-09-14
+  text: 'Following my research internship at Emergence AI, I coauthored a <a href="https://www.emergence.ai/blog/ss8awztldy2qh3lcs19jxndobobkb1">technical post on evaluating verifiable code generation</a>.'
+
+- date: 2026-08-17
+  text: 'Our extended abstract on WAN-aware LLM training appeared at the <a href="https://conferences.sigcomm.org/sigcomm/2026/naic/">ACM SIGCOMM Workshop on Networks for AI Computing (NAIC)</a>.'
+
+- date: 2026-06-01
+  text: 'Prepared a poster for AIMACCS 2026 on <a href="https://arxiv.org/abs/2605.19145">PMF-CL</a>, our May preprint on minimizing forgetting across conflicting tasks in continual learning.'
+
+- date: "2025-11"
+  text: 'Our paper <a href="https://aclanthology.org/2025.emnlp-main.1046/">EcoLoRA</a>, on communication-efficient federated fine-tuning of large language models, appeared in the EMNLP 2025 proceedings.'
+
 - date: 2025-09-20
   text: "Prof. Kevin Liu (advisor) presented my work on Federated Split Learning in a geo-distributed setup at the NSF AI-EDGE Year 4 review."
 
@@ -19,5 +40,11 @@
 - date: 2024-04-28
   text: "Defended my research work on Robust Blind Image Denoising as an MS Thesis!  Thank you, Prof. Philip Schniter, for mentoring me throughout my previous 4 years."
 
-# TODO: Add Asilomar news, and all other old work
-- date: 
+- date: "2023-10"
+  text: "Presented a poster on a spline-based learned convex regularizer for image recovery at Asilomar 2023."
+
+- date: "2023-02"
+  text: 'At <a href="https://baspfrontiers.org/wp-content/uploads/BASPFrontiers2023Proc-6.pdf">BASP Frontiers 2023</a>, my advisor, Prof. Philip Schniter, presented the poster for my first-author work on deep regularization via bilevel optimization with adversarial regularization.'
+
+- date: "2022-11"
+  text: "Gave a talk on deep regularization via bilevel optimization at Asilomar 2022."
