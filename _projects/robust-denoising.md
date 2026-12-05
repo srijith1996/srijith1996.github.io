@@ -2,6 +2,7 @@
 title: "Robust image denoising"
 date: 2024-05-01
 image: "/assets/my_img/projects/robust_den/thumb.png"
+thumbnail: "/assets/my_img/projects/thumbnails/robust-denoising.webp"
 description: "Robust blind-image denoising using instance normalization"
 ---
 

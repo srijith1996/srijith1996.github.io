@@ -13,8 +13,8 @@
 - date: 2026-08-17
   text: 'Our extended abstract on WAN-aware LLM training appeared at the <a href="https://conferences.sigcomm.org/sigcomm/2026/naic/">ACM SIGCOMM Workshop on Networks for AI Computing (NAIC)</a>.'
 
-- date: 2026-06-01
-  text: 'Prepared a poster for AIMACCS 2026 on <a href="https://arxiv.org/abs/2605.19145">PMF-CL</a>, our May preprint on minimizing forgetting across conflicting tasks in continual learning.'
+- date: "2026-06"
+  text: 'Presented a <a href="/assets/pdfs/pmf_cl_aimaccs2026.pdf">poster</a> on <a href="/projects/pmf-cl/">PMF-CL</a>, our work on minimizing forgetting across conflicting continual learning tasks, at AIMACCS 2026.'
 
 - date: "2025-11"
   text: 'Our paper <a href="https://aclanthology.org/2025.emnlp-main.1046/">EcoLoRA</a>, on communication-efficient federated fine-tuning of large language models, appeared in the EMNLP 2025 proceedings.'

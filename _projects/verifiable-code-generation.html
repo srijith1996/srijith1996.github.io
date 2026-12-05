@@ -1,0 +1,30 @@
+---
+title: "Verifiable Code Generation"
+date: 2026-10-07
+image: "https://images.squarespace-cdn.com/content/69af1b77df627e3fed4f484d/49e63efe-120a-412b-8e27-8fd3a5e35414/vcg_workflow.png?content-type=image%2Fpng"
+thumbnail: "/assets/my_img/projects/thumbnails/verifiable-code-generation.webp"
+description: "Evaluating whether AI-generated formal specifications capture what users intend."
+---
+
+<h3>Beyond Type-checking: Towards Holistic Evaluation of Formal Specification Generation</h3>
+<p><strong>Srijith Nair</strong>, Aditya Vempaty, Jia Liu, and Ashish Jagmohan<br>
+Research internship at <strong>Emergence AI</strong>. Accepted at <strong>NeurIPS 2026 VeriCodeGen</strong>, the Workshop on AI for Verifiable Coding.</p>
+
+<p>
+  <a href="https://arxiv.org/abs/2610.10604" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/arXiv-paper-red" alt="Read the Beyond Type-checking arXiv preprint"></a>
+  <a href="https://openreview.net/pdf?id=445UmzSXe6" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/NeurIPS_2026-VeriCodeGen-blue" alt="Read the NeurIPS 2026 VeriCodeGen workshop paper (PDF)"></a>
+  <a href="https://www.emergence.ai/blog/ss8awztldy2qh3lcs19jxndobobkb1" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Emergence_AI-blog-black" alt="Read the technical blog post at Emergence AI"></a>
+</p>
+
+<h3>Does the specification capture the request?</h3>
+<p>A proof can show that generated code satisfies its formal contract. The guarantees depend on how faithfully that contract captures the user's request. For example, if an agent is asked to return the largest array element, it might specify only that the result belongs to the array. A proof of that contract leaves the central requirement unchecked.</p>
+
+<figure>
+  <img src="{{ page.image | escape }}" alt="Workflow from a natural-language requirement through formal specification and implementation to machine-checked verification." loading="lazy">
+  <figcaption>From a natural-language requirement to machine-checked code. Figure from the Emergence AI technical post.</figcaption>
+</figure>
+
+<h3>Evaluating specifications from multiple angles</h3>
+<p>At Emergence AI, I worked on evaluating generated formal specifications in Lean 4. We assembled <strong>350 tasks from VERINA and CLEVER</strong> and developed a framework to measure formal validity, similarity and equivalence to reference specifications, and agreement with expected behavior. The behavioral checks distinguish whether a specification accepts the required inputs, allows valid outputs, and rejects invalid ones.</p>
+
+<p>In a controlled example, a specification passed every positive and negative output check while accepting <strong>none of the required inputs</strong>. Measuring input coverage separately exposed the failure. The accompanying blog post describes the broader evaluation harness for specification and proof generation in Lean 4 and Dafny.</p>

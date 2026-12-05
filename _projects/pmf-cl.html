@@ -1,0 +1,29 @@
+---
+title: "PMF-CL: Continual Learning with Conflicting Tasks"
+date: 2026-06-01
+image: "/assets/my_img/projects/pmf_cl/task-tradeoffs.png"
+thumbnail: "/assets/my_img/projects/thumbnails/pmf-cl.webp"
+description: "Finding Pareto-optimal trade-offs between old and new tasks without replaying past data."
+---
+
+<h3>PMF-CL: Pareto-Minimal-Forgetting Continual Learner for Conflicting Tasks</h3>
+<p><strong>Srijith Nair</strong>, Atilla Eryilmaz, and Jia (Kevin) Liu<br>
+<em>Under review at ICLR 2027</em></p>
+<p><a href="https://arxiv.org/pdf/2605.19145" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/arXiv-paper-red" alt="Read the PMF-CL arXiv paper (PDF)"></a>
+<a href="{{ '/assets/pdfs/pmf_cl_aimaccs2026.pdf' | relative_url }}" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/AIMACCS_2026-poster-blue" alt="Open the AIMACCS 2026 poster (PDF)"></a></p>
+
+<h3>When tasks disagree, what should a model remember?</h3>
+<p>Continual learning updates a model as new tasks arrive, often without access to earlier datasets. When tasks have different optimal parameters, some loss on earlier tasks can be unavoidable. We frame this as a <strong>multi-objective optimization</strong> problem: choose how much weight to give each task, then find a model for which improving one task would require worsening another.</p>
+
+<figure>
+  <img src="{{ '/assets/my_img/projects/pmf_cl/task-tradeoffs.png' | relative_url }}" alt="Three task loss contours centered at different parameter values." width="460" style="max-width:100%;height:auto" loading="lazy">
+  <figcaption>Conflicting tasks prefer different parameters, so the learner has to choose a trade-off.</figcaption>
+</figure>
+
+<h3>Replace replay with summaries of past losses</h3>
+<p><strong>PMF-CL</strong>, the Pareto-Minimal-Forgetting Continual Learner, summarizes past tasks through their loss structure. For quadratic objectives, it updates a running curvature matrix and a weighted vector as each task arrives. These statistics suffice to recover the weighted optimum without revisiting past data. For a model with <em>d</em> parameters, their storage is O(<em>d</em>²), independent of the number of tasks. For objectives with quadratic upper bounds, the method instead optimizes the surrogate and uses it to bound forgetting relative to each task’s own optimum.</p>
+
+<h3>What the poster shows</h3>
+<p>In the poster’s synthetic linear regression experiments, the tasks have deliberately different optima. With task weights proportional to dataset size, the sequential updates recover the solution obtained by fitting all the data jointly. The poster compares prediction error and distance to that hindsight solution against sequential gradient descent, experience replay, synaptic intelligence, and dark experience replay.</p>
+
+<iframe src="{{ '/assets/pdfs/pmf_cl_aimaccs2026.pdf' | relative_url }}" title="PMF-CL poster presented at AIMACCS 2026" width="100%" height="650" loading="lazy"></iframe>

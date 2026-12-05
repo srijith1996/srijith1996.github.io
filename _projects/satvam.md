@@ -2,6 +2,7 @@
 title: "SATVAM"
 date: 2019-09-24
 image: "/assets/my_img/projects/satvam/thumb.png"
+thumbnail: "/assets/my_img/projects/thumbnails/satvam.webp"
 description: "Wireless sensor networks for air quality monitoring"
 ---
 

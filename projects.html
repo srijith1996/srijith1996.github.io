@@ -4,5 +4,22 @@ title: Projects
 description: A closer look at the methods, experiments, and systems behind my research.
 permalink: /projects/
 ---
-<div class="projects-grid">{% assign sorted_projects = site.projects | where_exp: 'p', 'p.date' | sort: 'date' | reverse %}{% for project in sorted_projects %}
-<article class="project-card"><a href="{{ project.url | relative_url }}"><div class="project-image"><img src="{{ project.image | relative_url }}" alt="" loading="lazy"></div><div class="project-card-copy"><p class="eyebrow">{{ project.date | date: '%Y' }} · Research project</p><h2>{{ project.title }}</h2><p>{{ project.description }}</p><span class="project-more">Explore project ↗</span></div></a></article>{% endfor %}</div>
+{% assign sorted_projects = site.projects | where_exp: 'p', 'p.date' | sort: 'date' | reverse %}
+<div class="projects-grid">
+  {% for project in sorted_projects %}
+    {% assign thumbnail = project.thumbnail | default: project.image %}
+    <article class="project-card">
+      <a href="{{ project.url | relative_url }}">
+        <div class="project-image">
+          <img src="{{ thumbnail | relative_url }}" alt="" width="720" height="360" loading="lazy" decoding="async">
+        </div>
+        <div class="project-card-copy">
+          <p class="eyebrow">{{ project.date | date: '%Y' }} · Research project</p>
+          <h2>{{ project.title }}</h2>
+          <p>{{ project.description }}</p>
+          <span class="project-more">Explore project ↗</span>
+        </div>
+      </a>
+    </article>
+  {% endfor %}
+</div>

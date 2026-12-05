@@ -2,6 +2,7 @@
 title: "CONETSI"
 date: 2020-01-07
 image: "/assets/my_img/projects/conetsi/thumb.png"
+thumbnail: "/assets/my_img/projects/thumbnails/conetsi.webp"
 description: "A routing protocol for network state monitoring in low-power constrained networks"
 ---
 ### On-Demand Distributed Network State Information Collection
