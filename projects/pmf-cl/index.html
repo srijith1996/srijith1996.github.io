@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Srijith Nair</title>
+<meta name="description" content="Finding Pareto-optimal trade-offs between old and new tasks without replaying past data.">
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/research.css">
+<script defer src="/assets/js/research.js"></script>
+</head><body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="header-inner">
+<a class="profile-photo" href="/"><img src="/assets/img/professional-photo.jpg" alt="Srijith Nair" width="112" height="112"></a>
+<a class="wordmark" href="/">Srijith Nair</a>
+<p class="profile-role">PhD candidate<br>The Ohio State University</p>
+<p class="profile-affiliation">NSF AI-EDGE Institute</p>
+<div class="profile-links"><a class="icon-link" href="https://scholar.google.com/citations?user=MZhKftQAAAAJ" aria-label="Google Scholar" title="Google Scholar"><svg aria-hidden="true" focusable="false" width="18" height="18"><use href="/assets/img/profile-icons.svg#scholar"></use></svg></a><a class="icon-link" href="https://github.com/srijith1996" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" focusable="false" width="18" height="18"><use href="/assets/img/profile-icons.svg#github"></use></svg></a><a class="icon-link" href="https://www.linkedin.com/in/srijithnair96/" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true" focusable="false" width="18" height="18"><use href="/assets/img/profile-icons.svg#linkedin"></use></svg></a><a class="icon-link" href="/assets/pdfs/cv.pdf" aria-label="Curriculum vitae (PDF)" title="Curriculum vitae (PDF)"><svg aria-hidden="true" focusable="false" width="18" height="18"><use href="/assets/img/profile-icons.svg#cv"></use></svg></a><a class="document-link" href="/assets/pdfs/resume.pdf" title="Résumé (PDF)"><svg aria-hidden="true" focusable="false" width="18" height="18"><use href="/assets/img/profile-icons.svg#resume"></use></svg><span>Résumé (PDF)</span></a></div>
+<nav aria-label="Main navigation">
+<a href="/#about">About</a><a href="/#news">News</a><a href="/#research">Research</a><a href="/#publications">Publications</a><a href="/projects/" >Projects</a><a href="/#cv">CV &amp; contact</a>
+</nav><div class="sidebar-contact"><a href="mailto:nair.203@osu.edu">nair.203@osu.edu</a></div></div></header>
+<main id="main" class="site-main"><div class="page-heading"><p class="eyebrow">Research portfolio</p><h1>PMF-CL: Continual Learning with Conflicting Tasks</h1><p class="lead">Finding Pareto-optimal trade-offs between old and new tasks without replaying past data.</p></div><div class="project-detail"><h3>PMF-CL: Pareto-Minimal-Forgetting Continual Learner for Conflicting Tasks</h3>
+<p><strong>Srijith Nair</strong>, Atilla Eryilmaz, and Jia (Kevin) Liu<br>
+<em>Under review at ICLR 2027</em></p>
+<p><a href="https://arxiv.org/pdf/2605.19145" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/arXiv-paper-red" alt="Read the PMF-CL arXiv paper (PDF)"></a>
+<a href="/assets/pdfs/pmf_cl_aimaccs2026.pdf" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/AIMACCS_2026-poster-blue" alt="Open the AIMACCS 2026 poster (PDF)"></a></p>
+
+<h3>When tasks disagree, what should a model remember?</h3>
+<p>Continual learning updates a model as new tasks arrive, often without access to earlier datasets. When tasks have different optimal parameters, some loss on earlier tasks can be unavoidable. We frame this as a <strong>multi-objective optimization</strong> problem: choose how much weight to give each task, then find a model for which improving one task would require worsening another.</p>
+
+<figure>
+  <img src="/assets/my_img/projects/pmf_cl/task-tradeoffs.png" alt="Three task loss contours centered at different parameter values." width="460" style="max-width:100%;height:auto" loading="lazy">
+  <figcaption>Conflicting tasks prefer different parameters, so the learner has to choose a trade-off.</figcaption>
+</figure>
+
+<h3>Replace replay with summaries of past losses</h3>
+<p><strong>PMF-CL</strong>, the Pareto-Minimal-Forgetting Continual Learner, summarizes past tasks through their loss structure. For quadratic objectives, it updates a running curvature matrix and a weighted vector as each task arrives. These statistics suffice to recover the weighted optimum without revisiting past data. For a model with <em>d</em> parameters, their storage is O(<em>d</em>²), independent of the number of tasks. For objectives with quadratic upper bounds, the method instead optimizes the surrogate and uses it to bound forgetting relative to each task’s own optimum.</p>
+
+<h3>What the poster shows</h3>
+<p>In the poster’s synthetic linear regression experiments, the tasks have deliberately different optima. With task weights proportional to dataset size, the sequential updates recover the solution obtained by fitting all the data jointly. The poster compares prediction error and distance to that hindsight solution against sequential gradient descent, experience replay, synaptic intelligence, and dark experience replay.</p>
+
+<iframe src="/assets/pdfs/pmf_cl_aimaccs2026.pdf" title="PMF-CL poster presented at AIMACCS 2026" width="100%" height="650" loading="lazy"></iframe>
+</div></main>
+<footer class="site-footer"><span>Srijith Nair · The Ohio State University</span><a href="mailto:nair.203@osu.edu">Get in touch ↗</a></footer>
+</body></html>

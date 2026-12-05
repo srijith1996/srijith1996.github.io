@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Srijith Nair</title>
+<meta name="description" content="Evaluating whether AI-generated formal specifications capture what users intend.">
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/research.css">
+<script defer src="/assets/js/research.js"></script>
+</head><body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="header-inner">
+<a class="profile-photo" href="/"><img src="/assets/img/professional-photo.jpg" alt="Srijith Nair" width="112" height="112"></a>
+<a class="wordmark" href="/">Srijith Nair</a>
+<p class="profile-role">PhD candidate<br>The Ohio State University</p>
+<p class="profile-affiliation">NSF AI-EDGE Institute</p>
+<div class="profile-links"><a class="icon-link" href="https://scholar.google.com/citations?user=MZhKftQAAAAJ" aria-label="Google Scholar" title="Google Scholar"><svg aria-hidden="true" focusable="false" width="18" height="18"><use href="/assets/img/profile-icons.svg#scholar"></use></svg></a><a class="icon-link" href="https://github.com/srijith1996" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" focusable="false" width="18" height="18"><use href="/assets/img/profile-icons.svg#github"></use></svg></a><a class="icon-link" href="https://www.linkedin.com/in/srijithnair96/" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true" focusable="false" width="18" height="18"><use href="/assets/img/profile-icons.svg#linkedin"></use></svg></a><a class="icon-link" href="/assets/pdfs/cv.pdf" aria-label="Curriculum vitae (PDF)" title="Curriculum vitae (PDF)"><svg aria-hidden="true" focusable="false" width="18" height="18"><use href="/assets/img/profile-icons.svg#cv"></use></svg></a><a class="document-link" href="/assets/pdfs/resume.pdf" title="Résumé (PDF)"><svg aria-hidden="true" focusable="false" width="18" height="18"><use href="/assets/img/profile-icons.svg#resume"></use></svg><span>Résumé (PDF)</span></a></div>
+<nav aria-label="Main navigation">
+<a href="/#about">About</a><a href="/#news">News</a><a href="/#research">Research</a><a href="/#publications">Publications</a><a href="/projects/" >Projects</a><a href="/#cv">CV &amp; contact</a>
+</nav><div class="sidebar-contact"><a href="mailto:nair.203@osu.edu">nair.203@osu.edu</a></div></div></header>
+<main id="main" class="site-main"><div class="page-heading"><p class="eyebrow">Research portfolio</p><h1>Verifiable Code Generation</h1><p class="lead">Evaluating whether AI-generated formal specifications capture what users intend.</p></div><div class="project-detail"><h3>Beyond Type-checking: Towards Holistic Evaluation of Formal Specification Generation</h3>
+<p><strong>Srijith Nair</strong>, Aditya Vempaty, Jia Liu, and Ashish Jagmohan<br>
+Research internship at <strong>Emergence AI</strong>. Accepted at <strong>NeurIPS 2026 VeriCodeGen</strong>, the Workshop on AI for Verifiable Coding.</p>
+
+<p>
+  <a href="https://arxiv.org/abs/2610.10604" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/arXiv-paper-red" alt="Read the Beyond Type-checking arXiv preprint"></a>
+  <a href="https://openreview.net/pdf?id=445UmzSXe6" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/NeurIPS_2026-VeriCodeGen-blue" alt="Read the NeurIPS 2026 VeriCodeGen workshop paper (PDF)"></a>
+  <a href="https://www.emergence.ai/blog/ss8awztldy2qh3lcs19jxndobobkb1" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Emergence_AI-blog-black" alt="Read the technical blog post at Emergence AI"></a>
+</p>
+
+<h3>Does the specification capture the request?</h3>
+<p>A proof can show that generated code satisfies its formal contract. The guarantees depend on how faithfully that contract captures the user's request. For example, if an agent is asked to return the largest array element, it might specify only that the result belongs to the array. A proof of that contract leaves the central requirement unchecked.</p>
+
+<figure>
+  <img src="https://images.squarespace-cdn.com/content/69af1b77df627e3fed4f484d/49e63efe-120a-412b-8e27-8fd3a5e35414/vcg_workflow.png?content-type=image%2Fpng" alt="Workflow from a natural-language requirement through formal specification and implementation to machine-checked verification." loading="lazy">
+  <figcaption>From a natural-language requirement to machine-checked code. Figure from the Emergence AI technical post.</figcaption>
+</figure>
+
+<h3>Evaluating specifications from multiple angles</h3>
+<p>At Emergence AI, I worked on evaluating generated formal specifications in Lean 4. We assembled <strong>350 tasks from VERINA and CLEVER</strong> and developed a framework to measure formal validity, similarity and equivalence to reference specifications, and agreement with expected behavior. The behavioral checks distinguish whether a specification accepts the required inputs, allows valid outputs, and rejects invalid ones.</p>
+
+<p>In a controlled example, a specification passed every positive and negative output check while accepting <strong>none of the required inputs</strong>. Measuring input coverage separately exposed the failure. The accompanying blog post describes the broader evaluation harness for specification and proof generation in Lean 4 and Dafny.</p>
+</div></main>
+<footer class="site-footer"><span>Srijith Nair · The Ohio State University</span><a href="mailto:nair.203@osu.edu">Get in touch ↗</a></footer>
+</body></html>
